@@ -1,0 +1,8 @@
+# Agentic Bug Hunter - Python Dependencies
+
+# Core dependencies
+google-generativeai>=0.3.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0

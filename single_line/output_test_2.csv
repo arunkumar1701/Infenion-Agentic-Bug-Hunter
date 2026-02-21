@@ -1,0 +1,21 @@
+Code ID,Detected Bug Line,Generated Explanation
+16,1,The implementation on line 1 violates the documented usage pattern for this API.
+32,2,Typo suspected on line 2. The identifier 'dig2' appears to be a misspelling of the expected API constant.
+25,5,Line 5 incorrectly attempts to end a scope when it should be starting one.
+10,2,The method 'readHumanSeniority' called on line 2 does not exist or is deprecated in this API version.
+26,4,The numeric parameters used on line 4 do not match the expected API signature.
+23,25,The API method call sequence on line 25 is incorrect.
+4,3,The implementation on line 3 violates the documented usage pattern for this API.
+31,2,The method 'burst' called on line 2 does not exist or is deprecated in this API version.
+17,8,Typo suspected on line 8. The identifier 'getFFC' appears to be a misspelling of the expected API constant.
+27,2,Typo suspected on line 2. The identifier 'imeasRange' appears to be a misspelling of the expected API constant.
+24,3,Typo suspected on line 3. The identifier 'D0' appears to be a misspelling of the expected API constant.
+14,7,The implementation on line 7 violates the documented usage pattern for this API.
+9,3,The API method call sequence on line 3 is incorrect.
+13,3,The method 'getVesjkctor' called on line 3 does not exist or is deprecated in this API version.
+22,3,The value 70 on line 3 is invalid or out of range according to the API specification.
+29,4,"The method call on line 4 should not take any arguments, but 1 were provided."
+2,3,The value 35 on line 3 is invalid or out of range according to the API specification.
+20,1,The implementation on line 1 violates the documented usage pattern for this API.
+11,2,Typo suspected on line 2. The identifier 'iMeans' appears to be a misspelling of the expected API constant.
+3,4,The value 31 on line 4 is invalid or out of range according to the API specification.

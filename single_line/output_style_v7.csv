@@ -1,0 +1,21 @@
+Code ID,Detected Bug Line,Generated Explanation
+16,1,The constant 'TA::VECD' on line 1 is incorrect because the context requires a different mode selection. This results in an invalid configuration state.
+32,2,The target specified on line 2 does not match the expected identifier used for this operation. This results in the burst execution acting on an unintended target.
+25,5,The scope control on line 5 is incorrect because the lifecycle step is reversed relative to the documented execution order. This results in the session scope being mismanaged.
+10,2,The method used on line 2 does not correspond to the function expected for this operation. This results in the required data not being retrieved correctly.
+26,4,The method call sequence on line 4 is incorrect because required steps are executed in the wrong order. This results in the measurement operation not completing correctly.
+23,25,The method call sequence on line 25 is incorrect because dependent operations are invoked out of sequence. This results in inconsistent behavior during result collection.
+4,3,The parameter order on line 3 is incorrect because it does not match the required execution sequence described in the context. This results in undefined behavior.
+31,2,The method used on line 2 is invoked before the required runtime configuration is established. This results in incorrect runtime behavior.
+17,8,The method selected on line 8 does not match the documented function for obtaining the required result. This results in the requested value remaining unavailable.
+27,2,The method chosen on line 2 is not appropriate for the measurement operation described in the context. This results in the measurement step being skipped.
+24,3,The identifier used on line 3 refers to a different pin than the one later accessed. This results in captured data being unavailable at retrieval time.
+14,7,The argument list on line 7 is incorrect because it does not match the required parameters described in the context. This results in incorrect results.
+9,3,The method call sequence on line 3 is incorrect because execution boundaries are not respected. This results in the operation terminating improperly.
+13,3,The method name on line 3 does not correspond to any valid operation described in the context. This results in the background processing step failing.
+22,3,The value 70 on line 3 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.
+29,4,The identifier used on line 4 does not align with the documented routing target. This results in status information being retrieved for an incorrect path.
+2,3,The value 35 on line 3 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.
+20,1,The parameter on line 1 is incorrect because the context requires uploads to be enabled for this operation. This results in results not being uploaded as documented.
+11,2,The method invoked on line 2 does not align with the documented measurement function. This results in incorrect measurement behavior.
+3,4,The value 31 on line 4 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.

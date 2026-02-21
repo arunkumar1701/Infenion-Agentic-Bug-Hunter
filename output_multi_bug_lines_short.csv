@@ -1,0 +1,21 @@
+Code ID,Detected Bug Line,Generated Explanation
+16,1,The constant 'TA::VECD' on line 1 is incorrect because the context requires a different mode selection. This results in an invalid configuration state.
+32,"2,3,4,5",The target on line 2 is incorrect because it does not match the expected identifier for this operation. This results in acting on the wrong target.
+25,"4,6,7",The code on line 4 is incorrect because it violates a required order or parameter rule described in the context. This results in undefined behavior.
+10,"2,4",The method on line 2 is incorrect because it is not the required operation for this context. This results in data not being retrieved.
+26,"4,5,6,7,8,9,10",The call sequence on line 4 is incorrect because measurement is requested before setup completes. This results in incomplete measurement results.
+23,25,The call sequence on line 25 is incorrect because dependent steps are invoked out of order. This results in inconsistent result collection.
+4,3,The parameter order on line 3 is incorrect because it does not match the required execution sequence described in the context. This results in undefined behavior.
+31,"2,4,5,6,7,9,11",The method on line 2 is incorrect because it runs before runtime configuration is established. This results in incorrect runtime behavior.
+17,8,The method on line 8 is incorrect because it is not the documented function for this result. This results in requested value being unavailable.
+27,"2,5",The method on line 2 is incorrect because it is not valid for this measurement context. This results in measurement step being skipped.
+24,"3,4",The pin identifier on line 3 is incorrect because it differs from the later retrieval target. This results in missing captured data.
+14,7,The argument list on line 7 is incorrect because it does not match the required parameters described in the context. This results in incorrect results.
+9,3,The call sequence on line 3 is incorrect because execution boundaries are not respected. This results in sequence terminating incorrectly.
+13,"3,4,5",The method on line 3 is incorrect because it is not a valid background operation in the context. This results in no valid output.
+22,3,The value 70 on line 3 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.
+29,"3,4,6,7",The routing target on line 3 is incorrect because it does not match the documented path. This results in status being read from the wrong path.
+2,3,The value 35 on line 3 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.
+20,"1,5",The parameter on line 1 is incorrect because the context requires uploads to be enabled for this operation. This results in results not being uploaded as documented.
+11,"2,3",The method on line 2 is incorrect because it is not the required measurement function. This results in incorrect measurement behavior.
+3,4,The value 31 on line 4 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.

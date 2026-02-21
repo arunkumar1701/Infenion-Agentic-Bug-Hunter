@@ -1,0 +1,21 @@
+Code ID,Detected Bug Line,Generated Explanation
+16,1,Incorrect Mode: Setting vecEditMode to TA::VECD is wrong; editing different vectors in the same label with copyLabel requires TA::VTT mode.
+32,2 3 5,Incorrect Terminal Action- RDI command chains for DC and functional bursts must end with .execute() not .burst() to trigger the command
+25,5,Structure Error: RDI_END is called before RDI_BEGIN; all RDI operations must be enclosed within a BEGIN-END block.
+10,2 4,Incorrect Function Names: The code uses non-existent functions for reading and retrieving humidity sensor data- use readHumSensor() and getHumSensor() instead.
+26,10,A DC force waveform and measurement operation requires .execute() to perform the action; .read() is not a valid terminal action for this sequence.
+23,25,Method Chaining Error- burstUpload() must be called on the smartVec() object not directly on rdi
+4,3,A voltage force value exceeds its declared range- the hardware cannot achieve the commanded voltage. The current clamp values are also inverted- they should be low then high.
+31,4,The variable vec_port2 is used without being declared; declare vec_port2 as a vector<string> before its first use.
+17,8,Incorrect API pairing- the code configures for the first fail vector but retrieves the first failing cycle. These are distinct metrics; use getFFV to match the FFV configuration.
+27,5,The current measurement chain uses an invalid terminal action; iMeas() requires .execute() to trigger the measurement not .write().
+24,3,The RDI command chain is incomplete- it is missing the required .execute() method to trigger the measurement
+14,7,Function Call Error: The getAlarmValue function requires a pin name parameter; it was called without any arguments
+9,3,Invalid API chain- the end() method is called directly on rdi.cogo() twice; it must be called on the cogo node object.
+13,3 4 5,SmartRDI get function names are misspelled- use correct API names like getVectorBit getValue or getWaveform
+22,3,The readTempThresh function does not accept any parameters; remove the integer argument
+29,4 5 6,Calling retrievePmuxPinStatus inside an RDI_BEGIN/RDI_END block is incorrect; this function must be invoked outside these blocks.
+2,3 4 5,Alarm checking is ineffective; the DC force operation is performed immediately outside an RDI_BEGIN-RDI_END block. Alarm compare events require insertion within a pattern block often with an explicit ID or measurement.
+20,5,The requested digital capture sample count exceeds the maximum allowed; the limit is 8192 samples
+11,2 3,Measurement function names are misspelled; use 'iMeas' and 'vMeas'. The current range unit 'mAh' is incorrect; specify 'mA' or 'uA'.
+3,4,The forced voltage exceeds the configured voltage range- this is an invalid setup. The instrument cannot force a voltage higher than its specified range.

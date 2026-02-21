@@ -1,0 +1,21 @@
+Code ID,Detected Bug Line,Generated Explanation
+16,1,The constant 'TA::VECD' on line 1 is incorrect because the context requires a different mode selection. This results in an invalid configuration state.
+32,2,The method 'burst' on line 2 is incorrect because it is used in a context where execution is required before proceeding. This results in the operation not being completed.
+25,5,The scope control on line 5 is incorrect because the lifecycle step is reversed relative to the documented execution order. This results in the session scope being mismanaged.
+10,2,The method 'readHumanSeniority' on line 2 is incorrect because it is used where a different operation is required by the documented behavior. This results in incorrect or missing results.
+26,4,The method call sequence on line 4 is incorrect because required operations are missing or performed out of order. This results in the operation being incomplete.
+23,25,The method call sequence on line 25 is incorrect because required operations are missing or performed out of order. This results in the operation being incomplete.
+4,3,The parameter order on line 3 is incorrect because it does not match the required execution sequence described in the context. This results in undefined behavior.
+31,2,The method 'burst' on line 2 is incorrect because it is used incorrectly in this context. This results in incorrect runtime behavior.
+17,8,The method name on line 8 is incorrect because it contains a casing or spelling error relative to the documented behavior. This results in the intended operation not being performed.
+27,2,The method name on line 2 is incorrect because it contains a casing or spelling error relative to the documented behavior. This results in the intended operation not being performed.
+24,3,The identifier on line 3 is incorrect because 'D0' does not match the documented naming used for this operation. This results in results being retrieved for the wrong target.
+14,7,The argument list on line 7 is incorrect because it does not match the required parameters described in the context. This results in incorrect results.
+9,3,The method call on line 3 is incorrect because a required step is repeated when it should only occur once. This results in incorrect execution order.
+13,3,The method 'getVesjkctor' on line 3 is incorrect because it is used incorrectly in this context. This results in incorrect runtime behavior.
+22,3,The value 70 on line 3 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.
+29,4,The method call on line 4 is incorrect because it occurs after the documented session scope ends. This results in stale or inconsistent results.
+2,3,The value 35 on line 3 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.
+20,1,The parameter on line 1 is incorrect because the context requires uploads to be enabled for this operation. This results in results not being uploaded as documented.
+11,2,The method name on line 2 is incorrect because it contains a casing or spelling error relative to the documented behavior. This results in the intended operation not being performed.
+3,4,The value 31 on line 4 is incorrect because it falls outside the allowed range described in the context. This results in invalid parameter data.

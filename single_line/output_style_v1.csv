@@ -1,0 +1,21 @@
+Code ID,Detected Bug Line,Generated Explanation
+16,1,The constant 'TA::VECD' on line 1 is incorrect because it is not valid for this specific mode. This causes an invalid configuration state.
+32,2,The method 'burst' on line 2 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+25,5,The scope control on line 5 is incorrect because it attempts to end a scope where one should start. This violates the documented lifecycle requirement.
+10,2,The method 'readHumanSeniority' on line 2 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+26,4,The method call sequence on line 4 is incorrect because it does not match the expected number of chained calls. This causes the operation to be incomplete or malformed.
+23,25,The method call sequence on line 25 is incorrect because it does not match the expected number of chained calls. This causes the operation to be incomplete or malformed.
+4,3,The code on line 3 is incorrect because it does not follow the documented pattern. This results in undefined behavior.
+31,2,The method 'burst' on line 2 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+17,8,The method 'getFFC' on line 8 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+27,2,The method 'imeasRange' on line 2 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+24,3,The constant 'D0' on line 3 is incorrect because it is not valid for this specific mode. This causes an invalid configuration state.
+14,7,The code on line 7 is incorrect because it does not follow the documented pattern. This results in undefined behavior.
+9,3,The method call sequence on line 3 is incorrect because it does not follow the documented order. This results in undefined behavior.
+13,3,The method 'getVesjkctor' on line 3 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+22,3,The value 70 on line 3 is incorrect because it falls outside the allowed range. This results in invalid parameter data.
+29,4,The method 'route' on line 4 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+2,3,The value 35 on line 3 is incorrect because it falls outside the allowed range. This results in invalid parameter data.
+20,1,The code on line 1 is incorrect because it does not follow the documented pattern. This results in undefined behavior.
+11,2,The method 'iMeans' on line 2 is incorrect because it is not a recognized function in this context. This results in an undefined operation.
+3,4,The value 31 on line 4 is incorrect because it falls outside the allowed range. This results in invalid parameter data.
